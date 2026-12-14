@@ -7,13 +7,13 @@ You wake in a coffin. The skeletons have work to do.
 No install. Works on phones and desktop, built for a Galaxy Fold.
 
 <p align="center">
-  <img src="media/01-coffin-creator.png" width="30%" alt="Character creator on the sorceress sitting in her open coffin">
-  <img src="media/02-crypt.png" width="30%" alt="Candlelit crypt with four coffins">
-  <img src="media/03-choose-hero.png" width="30%" alt="The sorceress sits up in her coffin">
+  <img src="https://raw.githubusercontent.com/izrielevan-create/deathhollow-play/f100870/media/01-coffin-creator.png" width="30%" alt="Character creator on the sorceress sitting in her open coffin">
+  <img src="https://raw.githubusercontent.com/izrielevan-create/deathhollow-play/f100870/media/02-crypt.png" width="30%" alt="Candlelit crypt with four coffins">
+  <img src="https://raw.githubusercontent.com/izrielevan-create/deathhollow-play/f100870/media/03-choose-hero.png" width="30%" alt="The sorceress sits up in her coffin">
 </p>
 <p align="center">
-  <img src="media/04-carlin-shore.png" width="30%" alt="Washed up on the misty shore of Carlin">
-  <img src="media/05-carlin-streets.png" width="30%" alt="Cobblestone streets of Carlin">
+  <img src="https://raw.githubusercontent.com/izrielevan-create/deathhollow-play/f100870/media/04-carlin-shore.png" width="30%" alt="Washed up on the misty shore of Carlin">
+  <img src="https://raw.githubusercontent.com/izrielevan-create/deathhollow-play/f100870/media/05-carlin-streets.png" width="30%" alt="Cobblestone streets of Carlin">
 </p>
 
 ## What's in it
