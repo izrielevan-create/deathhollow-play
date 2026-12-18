@@ -92,7 +92,7 @@ body {
 		</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
-<style>body{background:#000}</style>
+<style>body{background:#000}</style><script>(function(){if(window.dhAudio)return;var A={ctxs:[],gesture:false,auto:false};window.dhAudio=A;['AudioContext','webkitAudioContext'].forEach(function(n){var O=window[n];if(!O)return;var W=function(){var c=Reflect.construct(O,arguments);A.ctxs.push(c);return c;};W.prototype=O.prototype;try{Object.setPrototypeOf(W,O);}catch(e){}window[n]=W;});A.resumeAll=function(){A.ctxs.forEach(function(c){try{if(c.state!=='running'&&c.state!=='closed')c.resume();}catch(e){}});};A.state=function(){return A.ctxs.length?A.ctxs.map(function(c){return c.state;}).join(','):'none';};var g=function(){A.gesture=true;A.resumeAll();};['pointerdown','mousedown','touchstart','keydown'].forEach(function(e){window.addEventListener(e,g,{capture:true,passive:true});});A.auto=true;A.resumeAll();})();</script>
 	</head>
 	<body>
 		<canvas id="canvas">
@@ -111,7 +111,7 @@ body {
 
 		<script src="index.js"></script>
 		<script>
-const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":102981980,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
+const GODOT_CONFIG = {"args":[],"canvasResizePolicy":2,"emscriptenPoolSize":8,"ensureCrossOriginIsolationHeaders":true,"executable":"index","experimentalVK":false,"fileSizes":{"index.pck":103355524,"index.wasm":32012415},"focusCanvas":true,"gdextensionLibs":[],"godotPoolSize":4};
 const GODOT_THREADS_ENABLED = false;
 const engine = new Engine(GODOT_CONFIG);
 
